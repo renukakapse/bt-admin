@@ -13,8 +13,7 @@ export const authApi = createApi({
                 method: "POST",
                 body
             }),
-        }),
-        
+        }),        
         verifyAdmin: builder.mutation({
             query: (body) => ({
                 url: "login/verify",
